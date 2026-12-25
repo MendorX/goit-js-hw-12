@@ -1,14 +1,49 @@
-<!DOCTYPE html>
-<html lang="uk">
+<!doctype html>
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GoIT · Домашнє завдання</title>
+    <title>Image search · Pixabay</title>
+    <link rel="icon" href="data:," />
     <link rel="stylesheet" href="./css/styles.css" />
   </head>
   <body>
-    <!-- Розмітку додавай тут за технічним завданням -->
+    <main>
+      <form class="form" role="search">
+        <label>
+          <input
+            type="text"
+            name="search-text"
+            aria-label="Search images"
+            placeholder="Search images..."
+            maxlength="100"
+            required
+          />
+        </label>
+        <button type="submit">Search</button>
+      </form>
 
+      <ul
+        class="gallery"
+        id="gallery"
+        aria-label="Search results"
+        aria-live="polite"
+      ></ul>
+      <button
+        class="btn-load-more is-hidden"
+        type="button"
+        aria-controls="gallery"
+        disabled
+      >
+        Load more
+      </button>
+      <span class="loader is-hidden" role="status"
+        >Loading images, please wait...</span
+      >
+      <p class="credit">
+        Photos from <a href="https://pixabay.com/">Pixabay</a>
+      </p>
+    </main>
     <script type="module" src="./main.js"></script>
   </body>
 </html>

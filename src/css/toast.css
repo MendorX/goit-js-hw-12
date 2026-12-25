@@ -1,0 +1,56 @@
+.iziToast-wrapper.iziToast-wrapper-topRight {
+  padding: 36px;
+}
+
+.iziToast.search-error {
+  width: min(432px, 100%);
+  margin: 0;
+  padding: 20px 58px 20px 20px;
+  border-radius: 4px;
+  overflow: hidden;
+  font:
+    16px/24px 'Montserrat Variable',
+    sans-serif;
+  letter-spacing: 0.5px;
+}
+
+.iziToast.search-error::after {
+  box-shadow: none;
+}
+
+.iziToast.search-error .iziToast-body {
+  margin: 0;
+  padding-left: 32px !important;
+}
+
+.iziToast.search-error .iziToast-body .iziToast-texts {
+  margin: 0;
+  padding: 0;
+}
+
+.iziToast.search-error .iziToast-body .iziToast-message {
+  margin: 0;
+  font: inherit;
+  color: #fafafb;
+}
+
+.iziToast.search-error .error-icon {
+  background: url('../img/error.svg') center no-repeat;
+}
+
+.iziToast.search-error .iziToast-close {
+  width: 56px;
+  opacity: 1;
+  background: url('../img/close.svg') center no-repeat;
+}
+
+.iziToast.search-error .iziToast-progressbar {
+  background: #ffbebe;
+}
+
+@media (max-width: 1330px) {
+  .iziToast-wrapper.iziToast-wrapper-topCenter,
+  .iziToast-wrapper.iziToast-wrapper-topRight {
+    padding: 92px 16px 0;
+  }
+}

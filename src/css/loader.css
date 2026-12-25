@@ -1,0 +1,26 @@
+.loader {
+  text-align: center;
+}
+
+.gallery:not(:empty) ~ .loader {
+  margin-top: 32px;
+}
+
+/* Circle 01, adapted from https://cssloaders.github.io/ */
+.loader::after {
+  content: '';
+  display: block;
+  width: 28px;
+  height: 28px;
+  margin: 10px auto 0;
+  border: 3px solid #e1e8ff;
+  border-bottom-color: #4e75ff;
+  border-radius: 50%;
+  animation: rotation 1s linear infinite;
+}
+
+@keyframes rotation {
+  to {
+    transform: rotate(360deg);
+  }
+}
