@@ -1,6 +1,6 @@
 import axios from 'axios';
 
-const API_KEY = import.meta.env.VITE_PIXABAY_API_KEY;
+const API_KEY = '59363704-172c03c863e760b836d23c70e';
 export const PER_PAGE = 15;
 const cache = new Map();
 const DAY = 24 * 60 * 60 * 1000;
